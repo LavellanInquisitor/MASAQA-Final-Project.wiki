@@ -212,7 +212,7 @@
 
 * Сhecking the processing of a request for information about products from the database
 
-  **5. Test-cases in attachment https://github.com/LavellanInquisitor/MASAQA-Final-Project.wiki.git**
+  **5. Test-cases in attachment https://github.com/LavellanInquisitor/MASAQA-Final-Project/wiki/Test%E2%80%90cases-final-project**
 
    **6. E2E test-caseins in attachment**
 
