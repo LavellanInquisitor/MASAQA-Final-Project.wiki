@@ -1,6 +1,6 @@
 **MASAQA_Final_Project**
 
-**1. Analysis and decomposition of requirements  (attached to the task)**
+**1. Analysis and decomposition of requirements  attached to the task https://github.com/LavellanInquisitor/MASAQA-Final-Project/wiki/Decomposition-Final-Project**
 
    **2. Business issue:** The purpose of the site is to sell products to the customer
 
