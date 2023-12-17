@@ -234,6 +234,6 @@
 
 * Checking performance without an Internet connection
 
-   **8. Executed tests in the attachment**
+   **8. Executed tests in the attachment https://github.com/LavellanInquisitor/MASAQA-Final-Project/wiki/Test%E2%80%90execution-final-project**
 
    **9. Bugs in the attachment https://github.com/LavellanInquisitor/MASAQA-Final-Project/wiki/Bug%E2%80%90reports-final-project**
